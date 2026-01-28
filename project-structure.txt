@@ -1,0 +1,25 @@
+churn-microservices-platform/
+├─ backend-java/               # Microservicio de negocio (Spring Boot)
+│  ├─ src/
+│  ├─ pom.xml
+│  └─ README.md
+├─ ml-service-python/          # Microservicio de IA (FastAPI/Flask + scikit-learn)
+│  ├─ app/
+│  │  ├─ main.py               # API REST
+│  │  ├─ model.joblib          # Modelo entrenado
+│  │  └─ __init__.py
+│  ├─ notebooks/
+│  │  └─ churn_model.ipynb     # Entrenamiento exploratorio (opcional)
+│  ├─ requirements.txt
+│  └─ README.md
+├─ db/
+│  ├─ init.sql                 # Script para crear tablas y datos de ejemplo
+│  └─ diagrams/                # Export de diagramas de MySQL Workbench
+├─ docker/
+│  ├─ docker-compose.yml
+│  ├─ Dockerfile.backend
+│  └─ Dockerfile.ml
+├─ docs/
+│  ├─ arquitectura.md
+│  └─ api-specs.md
+└─ README.md                   # Descripción general del proyecto
